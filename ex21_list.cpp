@@ -1,16 +1,11 @@
 #include <iostream>
 #include <list>
+
 using namespace std;
 
-int main() {
+void multiplicacao(int num) {
     list<int> numeros;
-    int num;
     int multip = 1;
-
-    cout << "------- MULTIPLICACAO DA LISTA -------\n\n";
-
-    cout << "Introduza o seu numero: ";
-    cin >> num;
 
     if (num > 0) {
         for (int i = num; i > 0; i--) {
@@ -27,6 +22,17 @@ int main() {
     }
 
     cout << "Resultado: " << multip << endl;
+}
+
+int main() {
+    int num;
+
+    cout << "------- MULTIPLICACAO DA LISTA -------\n\n";
+
+    cout << "Introduza o seu numero: ";
+    cin >> num;
+
+    multiplicacao(num);   // só passa o número
 
     cout << "\n\n";
 
